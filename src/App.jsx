@@ -135,7 +135,7 @@ function App() {
         </h2>
 
         <p className="mt-2 text-sm text-zinc-400">
-          Manda mensagem no WhatsApp
+          
         </p>
 
         <div className="mt-4 flex justify-center gap-4">
@@ -147,6 +147,15 @@ function App() {
           >
             WhatsApp
           </a>
+          
+          <a
+	    href={contact.github}
+	    target="_blank"
+	    rel="noopener noreferrer"
+	    className="rounded-full border border-zinc-700 px-5 py-2 text-sm transition hover:border-emerald-500 hover:text-emerald-400"
+	>
+	  GitHub
+	 </a>
         </div>
 
         <p className="mt-8 text-xs text-zinc-600">

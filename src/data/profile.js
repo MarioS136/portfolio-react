@@ -11,6 +11,7 @@ export const skills = [
 
 export const contact = {
   whatsapp: 'https://wa.mw/244930890708?s=t',
+  github: 'https://github.com/MarioS136',
   copyright: '© 2026 Mário - Huambo, Angola',
 }
 
