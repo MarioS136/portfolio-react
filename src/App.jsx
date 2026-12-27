@@ -1,5 +1,5 @@
 import projects from './data/projects'
-
+import { skills, contact } from './data/profile'
 
 function App() {
   return (
@@ -107,16 +107,7 @@ function App() {
           </p>
 
           <div className="mt-6 flex flex-wrap gap-2">
-            {[
-              'PHP',
-              'Laravel',
-              'Python',
-              'FastAPI',
-              'Django',
-              'MySQL',
-              'REST API',
-              'Git',
-            ].map((skill) => (
+            {skills.map((skill) => (
               <span
                 key={skill}
                 className="rounded-full bg-zinc-800 px-3 py-1 text-sm"
@@ -143,7 +134,7 @@ function App() {
 
         <div className="mt-4 flex justify-center gap-4">
           <a
-            href="https://wa.me/244930890708?s=t"
+            href={contact.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full bg-zinc-800 px-5 py-2 text-sm"
@@ -153,7 +144,7 @@ function App() {
         </div>
 
         <p className="mt-8 text-xs text-zinc-600">
-          © 2026 Mário - Huambo, Angola
+          {contact.copyright}
         </p>
       </footer>
 
