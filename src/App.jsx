@@ -1,5 +1,5 @@
 import projects from './data/projects'
-import { skills, contact } from './data/profile'
+import { skills, contact, about } from './data/profile'
 
 function App() {
   return (
@@ -104,12 +104,13 @@ function App() {
         <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-8">
           <h2 className="mb-4 text-2xl font-bold">Sobre mim</h2>
 
+	<p className="mb-3 font-medium text-emerald-400">
+  	   	{about.title}
+	</p>
+
           <p className="leading-relaxed text-zinc-400">
-            Com foco em Backend, gosto de construir a parte que ninguém vê,
-            mas que faz tudo funcionar: APIs, bases de dados, validações e
-            regras de negócio. Já construí sistemas de gestão de Trabalhos
-            de Fim de Curso, verificação de documentos e sistemas de pagamentos.
-          </p>
+  		{about.description}
+	  </p>
 
           <div className="mt-6 flex flex-wrap gap-2">
             {skills.map((skill) => (
