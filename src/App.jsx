@@ -69,6 +69,11 @@ function App() {
               key={project.id}
               className="rounded-2xl border border-zinc-800 bg-zinc-900 p-6 transition hover:border-emerald-500/50"
             >
+            <img
+	  	src={project.image}
+	  	alt={`Captura de ecrã do projecto ${project.title}`}
+	  	className="mb-5 h-48 w-full rounded-xl border border-zinc-800 object-cover object-top"
+		/>
               <span className="rounded-full bg-zinc-800 px-3 py-1 text-xs text-emerald-400">
                 {project.stack}
               </span>
