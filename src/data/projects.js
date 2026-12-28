@@ -26,6 +26,15 @@ const projects = [
     image: '/images/projects/api-bi.png',
     github_url: 'https://github.com/MarioS136/api-bi',
   },
+  {
+    id: 4,
+    title: 'Perdidos e Achados',
+    description: 'Sistema de gestão de items perdidos e achados',
+    stack: 'Django + Django Rest, Vue + Vite',
+    category: 'python',
+    image: '/images/projects/perdidos.png',
+    github_url: 'https://github.com/MarioS136/achados_perdidos.git',
+  },
 ]
 
 export default projects
